@@ -19,8 +19,10 @@
   <center><button onclick="ehleh()">Дахин эхлэх</button></center>
   <script>
     let niitzurag = [
-      "jims1.jpg", "jims2.jpg", "jims3.jpg", "jims4.jpg", "jims5.jpg", "jims6.jpg",
-      "jims1.jpg", "jims2.jpg", "jims3.jpg", "jims4.jpg", "jims5.jpg", "jims6.jpg"
+      "jims%20zurag/jims1.jpg", "jims%20zurag/jims2.jpg", "jims%20zurag/jims3.jpg",
+      "jims%20zurag/jims4.jpg", "jims%20zurag/jims5.jpg",
+      "jims%20zurag/jims1.jpg", "jims%20zurag/jims2.jpg", "jims%20zurag/jims3.jpg",
+      "jims%20zurag/jims4.jpg", "jims%20zurag/jims5.jpg"
     ];
     let talbar = document.getElementById("talbar");
     let zarlal=document.getElementById("zarlal")
@@ -48,7 +50,7 @@
             if (shine[0].src === shine[1].src) {
               shine = [];
               hosbolson+=1;
-              if(hosbolson===6){
+              if(hosbolson===5){
                 zarlal.textContent="Баяр хүргэе та яллаа!"
               }
             } else {
