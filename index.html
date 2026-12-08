@@ -4,14 +4,69 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+  <style>
+    body{background-color: cornflowerblue;}
+    div {display: flex; justify-content: center; align-items: center; 
+    }
+    #talbar { display: grid; grid-template-columns: repeat(4, 100px); gap: 10px; 
+    }
+    .card { width: 100px; height: 100px; background: #333; cursor: pointer; border-radius: 10px; 
+    }
+    .card img { width: 100%; height: 100%; object-fit: cover; display: none;  border-radius: 10px;
+    }
+  </style>
 </head>
 <body>
-    <h1>Hello Munkhjin</h1>
-    <p id="demo1"></p>
-    <p id="demo2"></p>
-    <script>
-        
-    </script>
-    
+  <div id="zarlal" style="color: black; font-size:20px;"></div><br>
+  <div id="talbar"></div><br>
+  <center><button onclick="ehleh()">Дахин эхлэх</button></center>
+  <script>
+    let niitzurag = [
+      "jims1.jpg", "jims2.jpg", "jims3.jpg", "jims4.jpg", "jims5.jpg", "jims6.jpg",
+      "jims1.jpg", "jims2.jpg", "jims3.jpg", "jims4.jpg", "jims5.jpg", "jims6.jpg"
+    ];
+    let talbar = document.getElementById("talbar");
+    let zarlal=document.getElementById("zarlal")
+    function ehleh(){
+      talbar.innerHTML = "";
+      zarlal.textContent="";
+      let songogdson = [];
+      let shine = [];
+      let hosbolson=0;
+    while (songogdson.length < 12) {
+      let too = Math.floor(Math.random() * 12);
+      if (!songogdson.includes(too)) {
+        songogdson.push(too);
+        let card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `<img src="${niitzurag[too]}">`;
+        card.onclick = function() {
+          let img = card.querySelector("img");
+          if (img.style.display === "block" || shine.length === 2) {
+            return;
+          }
+          img.style.display = "block";
+          shine.push(img);
+          if (shine.length === 2) {
+            if (shine[0].src === shine[1].src) {
+              shine = [];
+              hosbolson+=1;
+              if(hosbolson===6){
+                zarlal.textContent="Баяр хүргэе та яллаа!"
+              }
+            } else {
+              setTimeout(() => {
+                shine[0].style.display = "none";
+                shine[1].style.display = "none";
+                shine = [];
+              }, 800);
+            }
+          }
+        };
+        talbar.appendChild(card);
+      }
+    }
+  }ehleh();
+  </script>
 </body>
 </html>
