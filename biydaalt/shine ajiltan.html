@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+        <link rel="stylesheet" href="css/nav.css">
+        <link rel="icon" href="images/bod.jpg" type="image/gif">
+        <style>
+           a{
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+             <img src="images/bod.jpg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        </div>
+        <div class="logo-text">
+          <strong>Байгууламж-Од ХХК</strong>
+          <span>Хүний нөөцийн хэлтэс</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" >Нүүр</a>
+        <a href="karerin zam.html">Карьерын зам</a>
+        <a href="karerin shat.html">Карьерын шат</a>
+        <a href="#">Хүсэлт гаргах</a>
+        <a href="ahilt.html">Ахилт</a>
+        <a href="shine ajiltan.html" class="active">Шинэ ажилтан</a>
+        <a href="tvgeemel asuult.html" class="btn-apply mobile-only">Түгээмэл асуулт</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tvgeemel asuult.html" class="btn-apply desktop-only">Түгээмэл асуулт</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Цэс нээх">☰</button>
+      </div>
+    </div>
+  </header>
+<section class="onboarding-section">
+  <div class="container">
+     <h2 class="section-title">Шинэ ажилтны эхний 90 хоног</h2>
+    <div class="grid-4">
+      <div class="card day-card">
+        <div class="day-header">
+          <span class="day-num">1</span>
+          <span class="day-label">дэх өдөр</span>
+        </div>
+        <ul class="card-list">
+          <li>Чиглүүлэх өдөрлөг, үйлдвэр танилцах</li>
+          <li>ХАБЭА-н анхан шатны зааварчилгаа</li>
+          <li>Брэнд бүүк дэвтэр, ажлын хэрэгсэл</li>
+          <li>Ментороо танина</li>
+        </ul>
+      </div>
+      <div class="card day-card2">
+        <div class="day-header">
+          <span class="day-num">30</span>
+          <span class="day-label">хоног</span>
+        </div>
+        <ul class="card-list">
+          <li>ИТА сургагчтай ажлын байран дээрх сургалт</li>
+          <li>Ажлын үндсэн алхмуудыг эзэмших</li>
+          <li>Ментортой 2 долоо хоног тутам ярилцлага</li>
+        </ul>
+      </div>
+      <div class="card day-card3">
+        <div class="day-header">
+          <span class="day-num">60</span>
+          <span class="day-label">хоног</span>
+        </div>
+        <ul class="card-list">
+          <li>Зааварчилгаагүйгээр ажлаа хийж эхлэх</li>
+          <li>Удирдах ажилтан: түвшин тогтоох шалгалт (L1-1 → L1-2)</li>
+        </ul>
+      </div>
+      <div class="card day-card4">
+        <div class="day-header">
+          <span class="day-num">90</span>
+          <span class="day-label">хоног</span>
+        </div>
+        <ul class="card-list">
+          <li>Туршилтын хугацааны үнэлгээ</li>
+          <li>Ур чадварын хуудас, хөгжлийн төлөвлөгөө</li>
+          <li>II дэв рүү ахих боломж</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="support-section">
+  <div class="container">
+    <h2 class="section-title">Чи ганцаараа өсөхгүй</h2>
+    <div class="grid-4">
+      <div class="card support-card" style="border-top: 8px solid green;">
+        <h3>Ментор</h3>
+        <p>Шинэ ажилтан бүрт туршлагатай хамт олноос ментор томилно.</p>
+      </div>
+      <div class="card support-card3">
+        <h3>ИТА сургагч</h3>
+        <p>Инженер, техникийн ажилтнууд ажлын байран дээр чинь шууд заана.</p>
+      </div>
+      <div class="card support-card2">
+        <h3>Сургалт</h3>
+        <p>Мэргэжил дээшлүүлэх, ХАБЭА, Lean, удирдах ур чадварын сургалт жил бүр.</p>
+      </div>
+      <div class="card support-card">
+        <h3>Ил тод шалгуур</h3>
+        <p>Ахих шалгуур бичигдмэл, шийдвэрийг ур чадварын комисс гаргана.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+   <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+
+  </body>
+  </html>

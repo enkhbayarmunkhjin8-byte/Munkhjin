@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+        <link rel="stylesheet" href="css/nav.css">
+        <link rel="icon" href="images/bod.jpg" type="image/gif">
+        <style>
+           a{
+                text-decoration: none;
+            }
+            .newt{
+              align-items: center;
+              text-align: center;
+              padding-top: 200px;
+
+            }
+        </style>
+    </head>
+    <body>
+        <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+             <img src="images/bod.jpg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        </div>
+        <div class="logo-text">
+          <strong>Байгууламж-Од ХХК</strong>
+          <span>Хүний нөөцийн хэлтэс</span>
+        </div>
+      </a>
+
+       <nav class="nav-links" id="navLinks">
+        <a href="index.html">Нүүр</a>
+        <a href="bidnii_tuhai.html">Бидний тухай</a>
+        <a href="ajlin_bair.html">Ажлын байр</a>
+       <div class="dropdown">
+  <a href="#" class="dropdown-toggle"  class="active">Ажилтны булан <span class="caret">▾</span></a>
+  <div class="dropdown-menu">
+    <a href="#">Удирдлага</a>
+    <a href="#">Хүний нөөц</a>
+    <a href="ajiltan.html">Ажилтан</a>
+  </div>
+</div>
+        <a href="medee.html">Мэдээ</a>
+        <a href="#contact">Холбоо барих</a>
+        <a href="anket_ilgeeh.html" class="btn-apply mobile-only">Анкет илгээх</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="anket_ilgeeh.html" class="btn-apply desktop-only">Анкет илгээх</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Цэс нээх">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="newt">
+    <div>
+      <input type="text" id="username" placeholder="Нэвтрэх" style="border:none; border-bottom: 2px #ccc; height: 30px; text-align: center;">
+    </div>
+    <br>
+    <div>
+      <input type="password" id="password" placeholder="Нууц үг" style="border: none;height: 30px; text-align: center;">
+    </div><br>
+    <p id="mes"></p>
+    <div>
+      <button id="login" class="btn btn-primary">Нэвтрэх</button>
+    </div>
+  </div>
+<script>
+  const dropdownToggle = document.querySelector('.dropdown-toggle');
+  const dropdown = document.querySelector('.dropdown');
+
+  if (dropdownToggle && dropdown) {
+    dropdownToggle.addEventListener('click', (e) => {
+      if (window.innerWidth <= 992) {
+        e.preventDefault();
+        dropdown.classList.toggle('open');
+      }
+    });
+  }
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+
+    let user=document.getElementById("username");
+    let pass=document.getElementById("password");
+    let btn=document.getElementById("login");
+    let mess=document.getElementById("mes");
+
+    btn.addEventListener('click', ()=>{
+      if(user.value==="" || pass.value===""){
+        mess.style.color="red";
+        mess.textContent="Нэвтрэх нэр эсвэл нууц үг буруу байна."
+      }else if(user.value==="admin" && pass.value==="1234"){
+        window.location.href="karerin zam.html"
+      }else{
+        mess.style.color="red";
+        mess.textContent="Нэвтрэх нэр эсвэл нууц үг буруу байна."
+      }
+    });
+
+    pass.addEventListener("keypress", (e)=>{
+      if(e.key==='Enter'){
+        btn.click();
+      }
+    })
+
+
+</script>
+  
+    </body>
+</html>

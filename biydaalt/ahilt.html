@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+        <link rel="stylesheet" href="css/nav.css">
+        <link rel="icon" href="images/bod.jpg" type="image/gif">
+        <style>
+           a{
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+             <img src="images/bod.jpg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        </div>
+        <div class="logo-text">
+          <strong>Байгууламж-Од ХХК</strong>
+          <span>Хүний нөөцийн хэлтэс</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" >Нүүр</a>
+        <a href="karerin zam.html">Карьерын зам</a>
+        <a href="karerin shat.html">Карьерын шат</a>
+        <a href="#">Хүсэлт гаргах</a>
+        <a href="ahilt.html" class="active">Ахилт</a>
+        <a href="shine ajiltan.html">Шинэ ажилтан</a>
+        <a href="tvgeemel asuult.html" class="btn-apply mobile-only">Түгээмэл асуулт</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tvgeemel asuult.html" class="btn-apply desktop-only">Түгээмэл асуулт</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Цэс нээх">☰</button>
+      </div>
+    </div>
+  </header>
+<section class="ranks-section">
+  <div class="container">
+    <h2 class="section-title">Нэг давхарт ч гэсэн 5 шат өснө</h2>
+    <p class="section-subtitle">
+      Албан тушаал солихгүйгээр ур чадвараа нэмж, жил бүрийн үнэлгээгээр дараагийн дэвд ахина. 
+      Дэв ахих бүрт цалингийн шатлал нэмэгдэнэ. Код ингэж бичигдэнэ: 
+      <strong>L4-2-III = түвшин L4 · ахлах мэргэжилтэн · III дэв.</strong>
+    </p>
+    <div class="grid-5">
+      <div class="rank-card rank-1">
+        <div class="rank-roman">I</div>
+        <h3>Шинээр томилогдсон</h3>
+        <p>Суралцаж, зааварчилгаагаар ажиллана. Ментор чамтай хамт байна.</p>
+      </div>
+      <div class="rank-card rank-2">
+        <div class="rank-roman">II</div>
+        <h3>Дадлагажсан</h3>
+        <p>Үндсэн ажлаа эзэмшсэн. 3 сараас эхлэн ахиж болно.</p>
+      </div>
+      <div class="rank-card rank-3">
+        <div class="rank-roman">III</div>
+        <h3>Бүрэн гүйцэтгэгч</h3>
+        <p>Ажлаа бие даан, чанартай хийнэ. Үнэлгээ ≥70%.</p>
+      </div>
+      <div class="rank-card rank-4">
+        <div class="rank-roman">IV</div>
+        <h3>Туршлагатай</h3>
+        <p>Асуудал шийддэг, сайжруулалтын санал гаргадаг.</p>
+      </div>
+      <div class="rank-card rank-5">
+        <div class="rank-roman">V</div>
+        <h3>Тэргүүлэх</h3>
+        <p>Бусдыг сургадаг дотоод сургагч, багийн тулгуур.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="ahilt-section">
+  <div class="ahilt-container">
+    <h2 class="ahilt-title">Ахилт хэрхэн шийдэгддэг вэ</h2>
+    <div class="ahilt-grid">
+      <div class="ahilt-step">
+        <div class="ahilt-circle c1">1</div>
+        <h3>Жилийн үнэлгээ</h3>
+        <p>12-р сард гүйцэтгэл ба ур чадварын хуудсаа удирдлагатайгаа хамт бөглөнө.</p>
+      </div>
+      <div class="ahilt-step">
+        <div class="ahilt-circle c2">2</div>
+        <h3>Ур чадварын комисс</h3>
+        <p>IV–V дэв болон албан тушаал дэвших саналыг практик шалгалт, нотолгоогоор хянана.</p>
+      </div>
+      <div class="ahilt-step">
+        <div class="ahilt-circle c3">3</div>
+        <h3>Шийдвэр</h3>
+        <p>Хүний нөөцийн хэлтэс тушаал гаргаж, шинэ код, дэвийг бүртгэнэ.</p>
+      </div>
+      <div class="ahilt-step">
+        <div class="ahilt-circle c4">4</div>
+        <h3>3-р сараас мөрдөнө</h3>
+        <p>Шинэ ажлын жилээс цалин шинэчлэгдэнэ. Дэвшихэд цалин хэзээ ч буурахгүй.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+   <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+
+  </body>
+  </html>

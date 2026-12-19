@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+        <link rel="stylesheet" href="css/nav.css">
+        <link rel="icon" href="images/bod.jpg" type="image/gif">
+         <style>
+           a{
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+             <img src="images/bod.jpg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        </div>
+        <div class="logo-text">
+          <strong>Байгууламж-Од ХХК</strong>
+          <span>Хүний нөөцийн хэлтэс</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Нүүр</a>
+        <a href="bidnii_tuhai.html">Бидний тухай</a>
+        <a href="ajlin_bair.html" class="active">Ажлын байр</a>
+        <div class="dropdown">
+  <a href="#" class="dropdown-toggle">Ажилтны булан <span class="caret">▾</span></a>
+  <div class="dropdown-menu">
+    <a href="#">Удирдлага</a>
+    <a href="#">Хүний нөөц</a>
+    <a href="ajiltan.html">Ажилтан</a>
+  </div>
+</div>
+        <a href="medee.html">Мэдээ</a>
+        <a href="index.html#contact">Холбоо барих</a>
+        <a href="anket_ilgeeh.html" class="btn-apply mobile-only">Анкет илгээх</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="anket_ilgeeh.html" class="btn-apply desktop-only">Анкет илгээх</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Цэс нээх">☰</button>
+      </div>
+    </div>
+  </header>
+<section class="jobs-page">
+  <div class="container jobs-layout">
+    <div class="jobs-main">
+      <div class="search-controls">
+        <div class="control-group">
+          <label for="searchInput">Хайх</label>
+          <input type="text" id="searchInput" placeholder="Албан тушаал, түлхүүр үг">
+        </div>
+        <div class="control-group">
+          <label for="typeSelect">Ажлын төрөл</label>
+          <select id="typeSelect">
+            <option value="all">Бүгд</option>
+            <option value="full">Бүтэн цаг</option>
+            <option value="part">Цагийн</option>
+            <option value="normal">Ээлжийн</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="tab-btn active" data-category="all">Бүгд</button>
+        <button class="tab-btn" data-category="engineering">Инженер, техник</button>
+        <button class="tab-btn" data-category="quality">Чанарын хяналт</button>
+      </div>
+      <p class="jobs-count" id="jobsCount">2 ажлын байр олдлоо</p>
+      <div class="jobs-list" id="jobsList">
+        <div class="job-card" data-category="engineering" data-type="full">
+          <div class="job-info">
+            <span class="job-badge">Инженер, техник</span>
+            <h3>Цахилгааны инженер</h3>
+            <p class="job-meta">Бүтэн цаг · Үйлдвэр · Хугацаа: [Огноо] хүртэл</p>
+          </div>
+          <div class="job-actions">
+            <a href="#" class="btn-detail">Дэлгэрэнгүй</a>
+            <a href="anket_ilgeeh.html" class="btn-apply-job">Анкет илгээх</a>
+          </div>
+        </div>
+        <div class="job-card" data-category="quality" data-type="full">
+          <div class="job-info">
+            <span class="job-badge">Чанарын хяналт</span>
+            <h3>Чанарын мастер</h3>
+            <p class="job-meta">Бүтэн цаг · Үйлдвэр · Хугацаа: [Огноо] хүртэл</p>
+          </div>
+          <div class="job-actions">
+            <a href="#" class="btn-detail">Дэлгэрэнгүй</a>
+            <a href="anket_ilgeeh.html" class="btn-apply-job">Анкет илгээх</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="jobs-sidebar">
+      <div class="sidebar-card">
+        <h4>Сонгон шалгаруулалтын үе шат</h4>
+        <div class="steps-list">
+          <div class="step-item">
+            <span class="step-num">1</span>
+            <div class="step-text">
+              <strong>Анкет хүлээн авах</strong>
+              <span>Цахимаар эсвэл биечлэн</span>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">2</span>
+            <div class="step-text">
+              <strong>Анхан шатны шалгаруулалт</strong>
+              <span>Шаардлага хангасан эсэхийг нягтлах</span>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">3</span>
+            <div class="step-text">
+              <strong>Ярилцлага, ур чадварын шалгалт</strong>
+              <span>Нэгжийн удирдлагатай хамтран</span>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">4</span>
+            <div class="step-text">
+              <strong>Шийдвэр, ажилд авах</strong>
+              <span>Туршилтын хугацаа, дасан зохицох хөтөлбөр</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sidebar-card contact-card">
+        <h4>Асуух зүйл байна уу?</h4>
+        <p>Утас: 99861111, 99884529, 90129060</p>
+        <p>И-мэйл: <a href="mailto:Baiguulamjod.hr@gmail.com">Baiguulamjod.hr@gmail.com</a></p>
+      </div>
+    </aside>
+  </div>
+</section>
+<script>
+  const searchInput = document.getElementById('searchInput');
+  const typeSelect = document.getElementById('typeSelect');
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  const jobCards = document.querySelectorAll('.job-card');
+  const jobsCount = document.getElementById('jobsCount');
+
+  let currentCategory = 'all';
+
+  function filterJobs() {
+    const query = searchInput.value.toLowerCase();
+    const selectedType = typeSelect.value;
+    let visibleCount = 0;
+
+    jobCards.forEach(card => {
+      const title = card.querySelector('h3').textContent.toLowerCase();
+      const category = card.getAttribute('data-category');
+      const type = card.getAttribute('data-type');
+
+      const matchesSearch = title.includes(query);
+      const matchesCategory = currentCategory === 'all' || category === currentCategory;
+      const matchesType = selectedType === 'all' || type === selectedType;
+
+      if (matchesSearch && matchesCategory && matchesType) {
+        card.style.display = 'flex';
+        visibleCount++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    jobsCount.textContent = '${visibleCount} ажлын байр олдлоо';
+  }
+
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentCategory = btn.getAttribute('data-category');
+      filterJobs();
+    });
+  });
+
+  searchInput.addEventListener('input', filterJobs);
+  typeSelect.addEventListener('change', filterJobs);
+   const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+</script>
+    </body>
+</html>

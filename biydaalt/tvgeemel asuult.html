@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+        <link rel="stylesheet" href="css/nav.css">
+        <link rel="icon" href="images/bod.jpg" type="image/gif">
+        <style>
+           a{
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+             <img src="images/bod.jpg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        </div>
+        <div class="logo-text">
+          <strong>Байгууламж-Од ХХК</strong>
+          <span>Хүний нөөцийн хэлтэс</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" >Нүүр</a>
+        <a href="karerin zam.html">Карьерын зам</a>
+        <a href="karerin shat.html">Карьерын шат</a>
+        <a href="">Хүсэлт гаргах</a>
+        <a href="ahilt.html">Ахилт</a>
+        <a href="">Шинэ ажилтан</a>
+        <a href="tvgeemel asuult.html" class="btn-apply mobile-only">Түгээмэл асуулт</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tvgeemel asuult.html" class="btn-apply desktop-only">Түгээмэл асуулт</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Цэс нээх">☰</button>
+      </div>
+    </div>
+  </header>
+
+
+
+
+
+
+
+   <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+
+  </body>
+  </html>

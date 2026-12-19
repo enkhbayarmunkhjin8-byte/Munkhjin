@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+        <link rel="stylesheet" href="css/nav.css">
+        <link rel="icon" href="images/bod.jpg" type="image/gif">
+         <style>
+           a{
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+             <img src="images/bod.jpg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        </div>
+        <div class="logo-text">
+          <strong>Байгууламж-Од ХХК</strong>
+          <span>Хүний нөөцийн хэлтэс</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Нүүр</a>
+        <a href="bidnii_tuhai.html">Бидний тухай</a>
+        <a href="ajlin_bair.html">Ажлын байр</a>
+       <div class="dropdown">
+  <a href="#" class="dropdown-toggle">Ажилтны булан <span class="caret">▾</span></a>
+  <div class="dropdown-menu">
+    <a href="#">Удирдлага</a>
+    <a href="#">Хүний нөөц</a>
+    <a href="ajiltan.html">Ажилтан</a>
+  </div>
+</div>
+        <a href="medee.html">Мэдээ</a>
+        <a href="index.html#contact">Холбоо барих</a>
+        <a href="anket_ilgeeh.html" class="btn-apply mobile-only" class="active">Анкет илгээх</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="anket_ilgeeh.html" class="btn-apply desktop-only">Анкет илгээх</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Цэс нээх">☰</button>
+      </div>
+    </div>
+  </header>
+<section class="apply-section" id="applySection">
+  <div class="container">
+    <div class="apply-header">
+      <h2>Анкет илгээх</h2>
+      <p>Таны мэдээллийг зөвхөн сонгон шалгаруулалтад ашиглана. Хариуг [ХОНОГ] хоногийн дотор мэдэгдэнэ.</p>
+    </div>
+    <form class="apply-form" id="applicationForm">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="fullName">Овог, нэр</label>
+          <input type="text" id="fullName" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Утасны дугаар</label>
+          <input type="tel" id="phone" required>
+        </div>
+        <div class="form-group">
+          <label for="email">И-мэйл</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="jobSelect">Сонирхож буй ажлын байр</label>
+          <select id="jobSelect" required>
+            <option value="">Ажлын байр сонгох</option>
+            <option value="Цахилгааны инженер">Цахилгааны инженер</option>
+            <option value="Чанарын мастер">Чанарын мастер</option>
+          </select>
+        </div>
+        <div class="form-group full-width">
+          <label for="bio">Товч танилцуулга</label>
+          <textarea id="bio" rows="4"></textarea>
+        </div>
+        <div class="form-group full-width">
+          <label for="cvFile">Анкет, CV хавсаргах (PDF, Word)</label>
+          <div class="file-input-wrapper">
+            <input type="file" id="cvFile" accept=".pdf,.doc,.docx">
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-submit-form">Илгээх</button>
+    </form>
+  </div>
+</section>
+<script>
+   const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+</script>
+    </body>
+</html>

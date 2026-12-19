@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=yes">
+        <link rel="stylesheet" href="css/nav.css">
+        <link rel="icon" href="images/bod.jpg" type="image/gif">
+        <style>
+        </style>
+    </head>
+    <body>
+       <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+             <img src="images/bod.jpg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        </div>
+        <div class="logo-text">
+          <strong>Байгууламж-Од ХХК</strong>
+          <span>Хүний нөөцийн хэлтэс</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Нүүр</a>
+        <a href="bidnii_tuhai.html">Бидний тухай</a>
+        <a href="ajlin_bair.html">Ажлын байр</a>
+       <div class="dropdown">
+  <a href="#" class="dropdown-toggle">Ажилтны булан <span class="caret">▾</span></a>
+  <div class="dropdown-menu">
+    <a href="#">Удирдлага</a>
+    <a href="#">Хүний нөөц</a>
+    <a href="ajiltan.html">Ажилтан</a>
+  </div>
+</div>
+        <a href="medee.html">Мэдээ</a>
+        <a href="#contact">Холбоо барих</a>
+        <a href="anket_ilgeeh.html" class="btn-apply mobile-only">Анкет илгээх</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="anket_ilgeeh.html" class="btn-apply desktop-only">Анкет илгээх</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Цэс нээх">☰</button>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="subtitle">УГСАРМАЛ ТӨМӨР БЕТОН ЭДЛЭЛИЙН ҮЙЛДВЭР</p>
+        <h1>
+          Угсармал бетон эдлэлээр дамжуулан, эх орноо сурталчлан аюулгүй тав тухтай нийгмийг бий болгоход хувь нэмэр оруулах
+        </h1>
+        <div class="hero-buttons">
+          <a href="ajlin_bair.html" class="btn btn-outline">Нээлттэй ажлын байр харах</a>
+          <a href="ajiltan.html" class="btn btn-primary">Ажилтны булан</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/team.jpg" alt="Байгууламж-Од ХХК хамт олон">
+      </div>
+    </div>
+  </section>
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <h2>130</h2>
+        <p>орчим ажилтан</p>
+      </div>
+      <div class="stat-item">
+        <h2>47</h2>
+        <p>төрлийн ажлын байр</p>
+      </div>
+      <div class="stat-item">
+        <h2>2003</h2>
+        <p>онд үүсгэн байгуулагдсан</p>
+      </div>
+      <div class="stat-item">
+        <h2>30000м<sup>2</sup></h2>
+        <p>жилийн үйлдвэрлэлийн хүчин чадал</p>
+      </div>
+    </div>
+  </section>
+  <hr>
+  <footer id="contact" class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Байгууламж-Од ХХК</h3>
+        <p>Хяналт удирдлагын газар, Хүний нөөцийн хэлтэс</p>
+        <p><a href="https://baiguulamjod.com" target="_blank">www.baiguulamjod.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Холбоо барих</h3>
+        <p>Хаяг: Улаанбаатар хот, Баянгол дүүрэг, 20-р хороо,<br>
+           Үйлдвэрийн баруун бүс, Үйлдвэрийн тойруу 130/2 тоот</p>
+        <p>Утас: +976 99861111, 88022678, 90129060</p>
+        <p>И-мэйл: <a href="mailto:Baiguulamjod.hr@gmail.com">Baiguulamjod.hr@gmail.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Ажлын цаг</h3>
+        <p>Даваа–Баасан</p>
+        <p>09:00 - 18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Байгууламж-Од ХХК. Бүх эрх хуулиар хамгаалагдсан.</p>
+    </div>
+  </footer>
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+
+    </body>
+</html>

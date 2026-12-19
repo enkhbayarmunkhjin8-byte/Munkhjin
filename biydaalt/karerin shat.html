@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+        <link rel="stylesheet" href="css/nav.css">
+        <link rel="icon" href="images/bod.jpg" type="image/gif">
+        <style>
+           a{
+                text-decoration: none;
+            }
+            script{
+                font-family: 'Times New Roman', Times, serif;
+            }
+
+        </style>
+    </head>
+    <body>
+        <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+             <img src="images/bod.jpg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        </div>
+        <div class="logo-text">
+          <strong>Байгууламж-Од ХХК</strong>
+          <span>Хүний нөөцийн хэлтэс</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" >Нүүр</a>
+        <a href="karerin zam.html">Карьерын зам</a>
+        <a href="karerin shat.html" class="active">Карьерын шат</a>
+        <a href="#">Хүсэлт гаргах</a>
+        <a href="ahilt.html">Ахилт</a>
+        <a href="shine ajiltan.html">Шинэ ажилтан</a>
+        <a href="tvgeemel asuult.html" class="btn-apply mobile-only">Түгээмэл асуулт</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tvgeemel asuult.html" class="btn-apply desktop-only">Түгээмэл асуулт</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Цэс нээх">☰</button>
+      </div>
+    </div>
+  </header>
+  <section id="career-steps" class="steps-section">
+  <div class="steps-container">
+    <div class="steps-header">
+      <h2>Карьерын шат: давхар бүр нэг түвшин</h2>
+      <p>Доороос дээш уншина. Давхрыг сонговол тэнд ямар албан тушаал байдаг, юу чадах ёстой, дараагийн давхарт хэрхэн гарахыг харна.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="steps-nav">
+        <button class="step-btn active" data-level="l7-l9" data-color="#7c3aed">
+          <span class="badge" style="color: #7c3aed;">L7–L9</span>
+          <span class="label">Удирдах дээд түвшин</span>
+        </button>
+        <button class="step-btn" data-level="l5-l6" data-color="#8b5cf6">
+          <span class="badge" style="color: #8b5cf6;">L5–L6</span>
+          <span class="label">Дунд шатны удирдлага</span>
+        </button>
+        <button class="step-btn" data-level="l4" data-color="#0284c7">
+          <span class="badge" style="color: #0284c7;">L4</span>
+          <span class="label">Мэргэжилтэн, инженер</span>
+        </button>
+        <button class="step-btn" data-level="l3" data-color="#059669">
+          <span class="badge" style="color: #059669;">L3</span>
+          <span class="label">Мастер, эксперт</span>
+        </button>
+        <button class="step-btn" data-level="l2" data-color="#d97706">
+          <span class="badge" style="color: #d97706;">L2</span>
+          <span class="label">Мэргэшсэн ажилтан</span>
+        </button>
+        <button class="step-btn" data-level="l1" data-color="#ea580c">
+          <span class="badge" style="color: #ea580c;">L1</span>
+          <span class="label">Үндсэн / шинэ ажилтан</span>
+        </button>
+      </div>
+      <div class="step-detail-card" id="step-detail-card">
+        <h3 id="detail-title">L7–L9 · Удирдах дээд түвшин</h3>
+        <div class="roles-grid" id="detail-roles">
+          <div class="role-box">
+            <strong>Үйл ажиллагаа эрхэлсэн захирал</strong>
+            <span>L7 · I–V дэв</span>
+          </div>
+          <div class="role-box">
+            <strong>Захирал</strong>
+            <span>L8 · I–V дэв</span>
+          </div>
+          <div class="role-box">
+            <strong>Хүндэт захирал</strong>
+            <span>L9 · I–V дэв</span>
+          </div>
+        </div>
+        <hr class="divider">
+        <div class="bottom-info-grid">
+          <div class="skills-col">
+            <h4>Энэ давхарт юу чадах вэ</h4>
+            <ul id="detail-skills">
+              <li>Компанийн стратеги</li>
+              <li>Манлайлал</li>
+              <li>Хариуцлагатай шийдвэр</li>
+            </ul>
+          </div>
+          <div class="next-col">
+            <h4>Дээш гарах зам</h4>
+            <p id="detail-next">Компанийн оргил — дараагийн үеийг бэлтгэнэ</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+   <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+
+document.addEventListener("DOMContentLoaded", function () {
+  const careerData = {
+    "l7-l9": {
+      title: "L7–L9 · Удирдах дээд түвшин",
+      roles: [
+        { name: "Үйл ажиллагаа эрхэлсэн захирал", rank: "L7 · I–V дэв" },
+        { name: "Захирал", rank: "L8 · I–V дэв" },
+        { name: "Хүндэт захирал", rank: "L9 · I–V дэв" }
+      ],
+      skills: [
+        "Компанийн стратеги",
+        "Манлайлал",
+        "Хариуцлагатай шийдвэр"
+      ],
+      next: "Компанийн оргил — дараагийн үеийг бэлтгэнэ"
+    },
+    "l5-l6": {
+      title: "L5–L6 · Дунд шатны удирдлага",
+      roles: [
+        { name: "Хэлтэс, албаны дарга", rank: "L5 · I–V дэв" },
+        { name: "Газрын дарга, ерөнхий инженер", rank: "L6 · I–V дэв" },
+        {name: "Газрын дарга", rank: "L6 · I–V дэв" }
+      ],
+      skills: [
+        "Баг удирдах, хөгжүүлэх",
+        "Төсөв, төлөвлөгөөг хариуцах",
+        "Стратегийг хэрэгжүүлэх"
+      ],
+      next: "V дэв + Стратеги багийн шийдвэр -> Удирдах дээд түвшин"
+    },
+    "l4": {
+      title: "L4 · Мэргэжилтэн, инженер",
+      roles: [
+        { name: "Мэргэжилтэн, инженер", rank: "L4 · I–V дэв" },
+        { name: "Ахлах мэргэжилтэн, инженер", rank: "L4 · I–V дэв" },
+        {name: "Менежер", rank: "L4 · I–V дэв"}
+      ],
+      skills: [
+        "Мэргэжлийн гүнзгий мэдлэг",
+        "Төлөвлөх, дүн шинжилгээ хийх",
+        "Төсөл удирдах"
+      ],
+      next: "IV дэв + залгамж халааны нөөцөд бүртгэгдэх → Хэлтсийн дарга (L5)"
+    },
+    "l3": {
+      title: "L3 · Мастер, эксперт",
+      roles: [
+        { name: "Ээлжийн ажилтан", rank: "L3 · I–V дэв" },
+        { name: "Тусгай технологи, инноваци эзэмшигч", rank: "L3 · I–V дэв" },
+        { name: "Мастер", rank: "L3 · I–V дэв" },
+        { name: "Ахлах мастер", rank: "L3 · I–V дэв" }
+    ],
+      skills: [
+        "Үйлдвэрлэлийн багийг удирдах",
+        "Технологийн асуудлыг шийдэх",
+        "Дотоод сургагч болох"
+      ],
+      next: "IV–V дэв + холбогдох боловсрол, удирдлагын сургалт → Мэргэжилтэн, инженер (L4)"
+    },
+    "l2": {
+      title: "L2 · Мэргэшсэн ажилтан",
+      roles: [
+        { name: "Ур чадвартай ажилтан", rank: "L2 · I–V дэв" },
+        { name: "Мэргэшсэн ажилтан", rank: "L2 · I–V дэв" },
+        { name: "Ахлах ажилтан", rank: "L2 · I–V дэв" },
+        { name: "Бригадын ахлагч", rank: "L2 · I–V дэв" }
+      ],
+      skills: [
+        "Технологийн ажлыг бие даан хийх",
+        "Чанарын стандартыг хангах",
+        "Шинэ ажилтныг чиглүүлэх"
+      ],
+      next:"IV дэв + практик шалгалт, багийг удирдсан туршлага → Мастер, эксперт (L3)"
+    },
+    "l1": {
+      title: "L1 · Үндсэн / шинэ ажилтан",
+      roles: [
+        { name: "Шинэ ажилтан (туршилт)", rank: "L1 · I–V дэв" },
+        { name: "Туслах, дадлагажсан ажилтан", rank: "L1 · I–V дэв" },
+        { name: "Үндсэн ажилтан", rank: "L1 · I–V дэв" }
+      ],
+      skills: [
+        "ХАБЭА-н дүрмийг мөрдөх",
+        "Зааварчилгаагаар ажлаа хийх",
+        "Багтайгаа ажиллах"
+      ],
+      next: "III дэв + мэргэжлийн үнэмлэх, гэрчилгээ → Ур чадвартай ажилтан (L2-1)"
+    }
+  };
+
+  const buttons = document.querySelectorAll(".step-btn");
+  const detailTitle = document.getElementById("detail-title");
+  const detailRoles = document.getElementById("detail-roles");
+  const detailSkills = document.getElementById("detail-skills");
+  const detailNext = document.getElementById("detail-next");
+
+  // Эхний идэвхтэй товчны өнгийг оноох
+  const firstActive = document.querySelector(".step-btn.active");
+  if (firstActive) {
+    firstActive.style.backgroundColor = firstActive.getAttribute("data-color");
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      // Бүх товчийг энгийн төлөвт оруулах
+      buttons.forEach(function (b) {
+        b.classList.remove("active");
+        b.style.backgroundColor = "#ffffff";
+      });
+
+      // Дарсан товчийг идэвхжүүлэх
+      btn.classList.add("active");
+      const activeColor = btn.getAttribute("data-color") || "#7c3aed";
+      btn.style.backgroundColor = activeColor;
+
+      // Мэдээллийг солих
+      const levelKey = btn.getAttribute("data-level");
+      const data = careerData[levelKey];
+
+      if (data && detailTitle) {
+        detailTitle.textContent = data.title;
+
+        detailRoles.innerHTML = data.roles
+          .map(function (role) {
+            return (
+              '<div class="role-box">' +
+              "<strong>" + role.name + "</strong>" +
+              "<span>" + role.rank + "</span>" +
+              "</div>"
+            );
+          })
+          .join("");
+
+        detailSkills.innerHTML = data.skills
+          .map(function (skill) {
+            return "<li>" + skill + "</li>";
+          })
+          .join("");
+
+        detailNext.textContent = data.next;
+      }
+    });
+  });
+});
+</script>
+  </body>
+  </html>
